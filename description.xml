@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <identifier value="com.citekit.citeproc"/><version value="1.0.0"/><display-name><name lang="en">CiteKit</name></display-name>
+ <publisher><name lang="en">CiteKit</name></publisher>
+ <icon><default xlink:href="icon.png"/></icon>
+</description>

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Build artifacts
+dist/
+build/
+*.oxt
+
+# Backups
+*.bak
+*.swp
+*~
+
+# Personal data and credentials
+my-library.json
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Internal test reports
+BUILD-STATUS.txt
+CLOUD-TEST-RESULTS.txt
+UI-TEST-RESULTS.txt
+
+# System files
+.DS_Store
+Thumbs.db

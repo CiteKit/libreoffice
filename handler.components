@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<components xmlns="http://openoffice.org/2010/uno-components"><component loader="com.sun.star.loader.Python" uri="handler.py"><implementation name="com.citekit.citeproc.Handler"><service name="com.sun.star.frame.ProtocolHandler"/></implementation></component></components>
